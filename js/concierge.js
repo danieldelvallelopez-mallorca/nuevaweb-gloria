@@ -294,8 +294,7 @@
       bot(t("dinnerReady", {d:fmtDate(day), p:p.value + " " + t("people").toLowerCase()}) + (a ? " " + t("playing", {a:a}) : ""));
       track("concierge_dinner_intent", {people:+p.value, lead_time_days:Math.round((day - today()) / 86400000)});
       var reserve = (window.gloriaLinks && window.gloriaLinks.elpatioReserve) || "https://elpatiodegloria.com/reservas.html";
-      links([{label:t("sendRequest"), href:"el-patio.html", request:"restaurant", prefill:{date:d.value, pax:p.value}, primary:true, ev:"dinner_request"},
-        {label:t("reserve"), href:reserve, ev:"dinner_click"}, waLink(false), {label:t("orCall", {ph:CONFIG.phoneRoomsLabel}), href:"tel:" + CONFIG.phoneRooms, ev:"phone_click"}]);
+      links([{label:t("reserve"), href:reserve, primary:true, ev:"dinner_click"}, waLink(false), {label:t("orCall", {ph:CONFIG.phoneRoomsLabel}), href:"tel:" + CONFIG.phoneRooms, ev:"phone_click"}]);
     });
     list.appendChild(f); scroll();
   }
