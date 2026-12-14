@@ -199,4 +199,3 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 /* mismo H1 en todas las cabeceras con foto o vídeo */
 .hero h1,.page-hero:not(.pclose):not(.px-closing) h1,.exp-hero h1{font-size:clamp(2.6rem,5vw,4.3rem)!important;line-height:1.05!important;letter-spacing:0!important}
 .exp-hero h1{max-width:none!important}
-.exp-hero .hero-in{max-width:620px!important}
