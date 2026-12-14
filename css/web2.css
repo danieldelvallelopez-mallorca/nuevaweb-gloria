@@ -188,3 +188,15 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 .ct-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (max-width:900px){.ct-cards{grid-template-columns:1fr}.ct-map{aspect-ratio:4/5}}
 .contact-page .legal-wrap{max-width:1100px}
+
+/* ===== 14-12 (2): espacios iguales, sin franjas claras, H1 de cabecera único ===== */
+:root{--sec-pad:clamp(40px,4.2vw,60px)}
+/* la franja clara de 14 px antes del pie (margen que se escapaba) */
+.footer{display:flow-root}
+/* todas las secciones de texto con el mismo espacio arriba y abajo */
+.section:not(.brk-sec):not(.rm-stay):not(.moment-sec):not(.page-hero){padding-top:var(--sec-pad)!important;padding-bottom:var(--sec-pad)!important}
+.quote-band{padding-block:var(--sec-pad)!important}
+/* mismo H1 en todas las cabeceras con foto o vídeo */
+.hero h1,.page-hero:not(.pclose):not(.px-closing) h1,.exp-hero h1{font-size:clamp(2.6rem,5vw,4.3rem)!important;line-height:1.05!important;letter-spacing:0!important}
+.exp-hero h1{max-width:none!important}
+.exp-hero .hero-in{max-width:620px!important}
