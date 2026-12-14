@@ -15,7 +15,8 @@
 <link rel="stylesheet" href="css/styles.css?v=75">
 <link rel="stylesheet" href="css/concierge.css?v=3">
 <link rel="stylesheet" href="css/requests.css?v=3">
-<link rel="stylesheet" href="css/web2.css?v=3">
+<link rel="stylesheet" href="css/guest.css?v=1">
+<link rel="stylesheet" href="css/web2.css?v=4">
 <style>
   .exp-hero{position:relative;min-height:74vh;display:flex;align-items:center;color:var(--cream);
     margin-top:-88px;padding-top:88px;overflow:hidden;isolation:isolate;background:#33271d}
@@ -45,15 +46,16 @@
 <header class="site-header on-hero" id="header">
   <div class="header-in">
     <button class="nav-toggle" aria-label="Menu">☰</button>
-    <a class="logo" href="index.html"><img class="emblem emblem-light" src="img/emblem-light.png?v=4a5503ec" alt=""><img class="emblem emblem-dark" src="img/emblem-dark.png?v=d326d00e" alt=""><span class="txt"><span class="l1">GLÒRIA</span><span class="l2">de Sant Jaume</span></span></a>
+    <a class="logo" href="index.html"><img class="emblem emblem-light" src="img/emblem-light.png?v=4a5503ec" alt=""><img class="emblem emblem-dark" src="img/emblem-dark.png?v=d326d00e" alt=""><img class="wordmark emblem-light" src="img/wordmark-light.png?v=a053156a" alt="Glòria de Sant Jaume · Hotel"><img class="wordmark emblem-dark" src="img/wordmark-dark.png?v=da834aec" alt="Glòria de Sant Jaume · Hotel"></a>
     <nav class="main-nav">
+      <a href="index.html">Home</a>
       <a href="the-house.html">The House</a>
       <a href="rooms.html">Rooms</a>
-      <a href="el-patio.html">El Patio</a>
+      <a href="el-patio.html">Restaurant</a>
       <a href="wellness.html">Wellness</a>
       <a href="experiences.html" class="active">Experiences</a>
       <a href="palma.html">Palma</a>
-      <a class="nav-guest" href="guest.html">Guest area</a>
+      <a href="contact.html">Contact</a>
     </nav>
     <div class="header-right"><a class="btn btn-ghost-light" href="index.html#book" data-book>Book</a><span class="lang">EN ▾</span></div>
   </div>
@@ -63,11 +65,11 @@
 <section class="exp-hero">
   <div class="strip">
     <div class="col"><div class="imgframe"><img loading="eager" decoding="async" src="img/brass-gloria-monogram-hotel-palma.jpg?v=5a3a4961" alt="The Glòria monogram in brass"></div></div>
-    <div class="col"><div class="imgframe"><img loading="eager" decoding="async" src="img/cistern-pool-spa-experience-palma.jpg?v=f0142dad" alt="The cistern pool of the spa at Glòria"></div><span class="cap">Slower<br>days</span></div>
-    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/plated-dish-el-patio-dining-room-palma.jpg?v=3395b1b4" alt="A plated dish on a table at El Patio de Glòria, with the dining room behind"></div><span class="cap">Memorable<br>flavours</span></div>
-    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/signature-cocktail-bar-el-patio-de-gloria.jpg?v=dbf536d9" alt="A signature cocktail on the bar of El Patio de Glòria"></div><span class="cap">Beautiful<br>evenings</span></div>
-    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/pianist-playing-grand-piano-el-patio-palma.jpg?v=d5728891" alt="A pianist playing the grand piano at El Patio de Glòria"></div><span class="cap">Special<br>moments</span></div>
-    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/rooftop-pool-sant-jaume-bell-tower-palma.jpg?v=1afc5b62" alt="The rooftop pool of Glòria de Sant Jaume with the Sant Jaume bell tower"></div><span class="cap">Always<br>a good idea</span></div>
+    <div class="col"><div class="imgframe"><img loading="eager" decoding="async" src="img/spa-pool-warm-light-loungers-hotel-gloria-palma.jpg?v=93245a12" alt="The spa pool beneath Glòria de Sant Jaume"></div></div>
+    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/eggs-benedict-breakfast-el-patio-palma.jpg?v=49630be7" alt="Eggs Benedict for breakfast at El Patio de Glòria"></div></div>
+    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/signature-cocktail-bar-el-patio-de-gloria.jpg?v=dbf536d9" alt="A signature cocktail on the bar of El Patio de Glòria"></div></div>
+    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/bar-el-patio-de-gloria-wood-lights-palma.jpg?v=f9d4d87b" alt="The bar of El Patio de Glòria in warm evening light"></div></div>
+    <div class="col"><div class="imgframe"><img loading="lazy" decoding="async" src="img/rooftop-pool-sant-jaume-bell-tower-palma.jpg?v=1afc5b62" alt="The rooftop pool of Glòria de Sant Jaume with the Sant Jaume bell tower"></div></div>
   </div>
   <div class="hero-in">
     <span class="eyebrow" style="color:rgba(243,237,226,.85)">Experiences at Glòria</span>
@@ -86,29 +88,28 @@
     </div>
     <div class="photo-cards cols-4">
       <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/breakfast-table-courtyard-hotel-gloria-palma.jpg?v=5ea087cc" alt="The breakfast table at Glòria de Sant Jaume"></div><span class="eyebrow">Taste</span><h3>Breakfast at Glòria</h3><p>A calm and generous breakfast at El Patio, to start the day the Glòria way.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10.5h1.5a2 2 0 0 1 0 4H17"/><path d="M3 21h17"/></svg>Breakfast</span></div><div class="price">€35 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=Breakfast%20at%20Gl%C3%B2ria" data-track="experience_enquiry">Discover &amp; book →</a></div>
-      <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/spa-pool-loungers-breakfast-and-spa-palma.jpg?v=557eb158" alt="The spa pool and loungers beneath Glòria de Sant Jaume"></div><span class="eyebrow">Relax</span><h3>Breakfast &amp; Spa</h3><p>Begin the morning over breakfast at El Patio, followed by time to slow down beneath the house.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10.5h1.5a2 2 0 0 1 0 4H17"/><path d="M3 21h17"/></svg>Breakfast</span><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 13c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 18c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/></svg>Spa access</span></div><div class="price">€95 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=Breakfast%20%26%20Spa" data-track="experience_enquiry">Discover &amp; book →</a></div>
-      <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/spa-pool-stone-vault-lunch-and-spa-palma.jpg?v=dc147996" alt="The spa pool under the stone vault of Glòria de Sant Jaume"></div><span class="eyebrow">Relax</span><h3>Lunch &amp; Spa</h3><p>A relaxed lunch at El Patio and time to unwind in our wellness area beneath the house.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 1-2.5 4-2.5 7h2.5v11"/></svg>Lunch</span><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 13c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 18c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/></svg>Spa access</span></div><div class="price">€120 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=Lunch%20%26%20Spa" data-track="experience_enquiry">Discover &amp; book →</a></div>
-      <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/evening-cocktail-candlelight-el-patio.jpg?v=6f8ba4ef" alt="A cocktail by candlelight at the bar of El Patio de Glòria in the evening"></div><span class="eyebrow">Evening</span><h3>An Evening at Glòria</h3><p>Cocktail &amp; musical atmosphere at El Patio.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16l-8 9z"/><path d="M12 13v7M8 21h8"/></svg>Cocktail</span><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Musical atmosphere</span></div><div class="price">€45 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=An%20Evening%20at%20Gl%C3%B2ria" data-track="experience_enquiry">Discover &amp; book →</a></div>
+      <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/spa-pool-loungers-breakfast-and-spa-palma.jpg?v=557eb158" alt="The spa pool and loungers beneath Glòria de Sant Jaume"></div><span class="eyebrow">Relax</span><h3>Breakfast &amp; Spa</h3><p>Begin the morning over breakfast at El Patio, followed by time to slow down beneath the house.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10.5h1.5a2 2 0 0 1 0 4H17"/><path d="M3 21h17"/></svg>Breakfast</span><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 13c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 18c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/></svg>Spa access</span></div><div class="price">€70 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=Breakfast%20%26%20Spa" data-track="experience_enquiry">Discover &amp; book →</a></div>
+      <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/spa-pool-stone-vault-lunch-and-spa-palma.jpg?v=dc147996" alt="The spa pool under the stone vault of Glòria de Sant Jaume"></div><span class="eyebrow">Relax</span><h3>Lunch &amp; Spa</h3><p>A relaxed lunch at El Patio and time to unwind in our wellness area beneath the house.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 1-2.5 4-2.5 7h2.5v11"/></svg>Lunch</span><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 13c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 18c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/></svg>Spa access</span></div><div class="price">€95 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=Lunch%20%26%20Spa" data-track="experience_enquiry">Discover &amp; book →</a></div>
+      <div class="pc"><div class="imgframe"><img loading="lazy" decoding="async" src="img/evening-cocktail-candlelight-el-patio.jpg?v=6f8ba4ef" alt="A cocktail by candlelight at the bar of El Patio de Glòria in the evening"></div><span class="eyebrow">Evening</span><h3>An Evening at Glòria</h3><p>A cocktail and an aperitivo at El Patio, with live music.</p><div class="fam-icons"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16l-8 9z"/><path d="M12 13v7M8 21h8"/></svg>Cocktail</span><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Musical atmosphere</span></div><div class="price">€30 per person</div><a class="btn btn-ghost exp-book" href="mailto:reservas@gloriasantjaume.com?subject=An%20Evening%20at%20Gl%C3%B2ria" data-track="experience_enquiry">Discover &amp; book →</a></div>
     </div>
   </div>
 </section>
 
-<!-- 03 GLÒRIA FOR THE DAY -->
-<section class="section" style="background:var(--cream-2)">
-  <div class="wrap two-col">
-    <div>
-      <span class="eyebrow">Glòria for the Day</span>
-      <h2>Make Glòria part<br>of your day.</h2>
-      <p class="muted">You don't need an overnight stay to enjoy some of the experiences of the house. Begin with breakfast at El Patio, take time to slow down beneath Glòria, stay for lunch or simply choose a moment that feels like yours.</p>
-      <div class="stack-cta"><a class="btn btn-dark" href="#collection">Discover experiences →</a></div>
+
+<!-- 03 SERVICES (antes en guest.html) -->
+<div class="gx">
+  <section class="gx-svcs" id="services" aria-labelledby="gx-svcs-title">
+    <div class="gx-wrap">
+      <header class="gx-svcs-head">
+        <span class="orn-tile"><svg class="tile" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 37.3 37.3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.19 17.75C14.19 15.72 15.84 14.07 17.87 14.07M17.87 14.07C19.9 14.07 21.55 15.72 21.55 17.75M21.55 17.75C21.55 19.79 19.9 21.43 17.87 21.43M17.87 21.43C15.84 21.43 14.19 19.79 14.19 17.75M20.33 28.55C21.99 28.17 23.51 27.42 24.8 26.39M24.8 26.39C24.59 26.44 24.37 26.47 24.14 26.47M24.14 26.47C22.62 26.47 21.38 25.23 21.38 23.71M21.38 23.71C21.38 22.19 22.62 20.95 24.14 20.95M24.14 20.95C25.66 20.95 26.9 22.19 26.9 23.71M26.9 23.71C26.9 23.89 26.88 24.06 26.85 24.23M26.85 24.23C27.7 23.05 28.33 21.7 28.66 20.23M28.66 20.23L28.66 20.24M28.66 20.24C30.88 19.92 33.46 17.76 33.46 17.76M33.46 17.76L33.46 17.75M33.46 17.75L33.46 17.75M33.46 17.75C33.46 17.75 30.88 15.58 28.66 15.27M28.66 15.27L28.66 15.27M28.66 15.27C28.33 13.81 27.7 12.46 26.85 11.28M26.85 11.28C26.88 11.45 26.9 11.62 26.9 11.8M26.9 11.8C26.9 13.32 25.66 14.56 24.14 14.56M24.14 14.56C22.62 14.56 21.38 13.32 21.38 11.8M21.38 11.8C21.38 10.28 22.62 9.04 24.14 9.04M24.14 9.04C24.37 9.04 24.59 9.07 24.8 9.12M24.8 9.12C23.51 8.09 21.99 7.34 20.33 6.96M20.33 6.96C19.95 4.78 17.88 2.31 17.88 2.31M17.88 2.31L17.87 2.31M17.87 2.31L17.86 2.31M17.86 2.31C17.86 2.31 15.79 4.78 15.41 6.96M15.41 6.96C13.75 7.34 12.23 8.09 10.94 9.12M10.94 9.12C11.15 9.07 11.38 9.04 11.6 9.04M11.6 9.04C13.13 9.04 14.36 10.28 14.36 11.8M14.36 11.8C14.36 13.32 13.13 14.56 11.6 14.56M11.6 14.56C10.08 14.56 8.84 13.32 8.84 11.8M8.84 11.8C8.84 11.62 8.86 11.45 8.89 11.28M8.89 11.28C8.04 12.46 7.42 13.81 7.08 15.27M7.08 15.27L7.08 15.27M7.08 15.27C4.86 15.58 2.28 17.75 2.28 17.75M2.28 17.75L2.28 17.75M2.28 17.75L2.28 17.76M2.28 17.76C2.28 17.76 4.86 19.92 7.08 20.24M7.08 20.24L7.08 20.23M7.08 20.23C7.42 21.7 8.04 23.05 8.89 24.23M8.89 24.23C8.86 24.06 8.84 23.89 8.84 23.71M8.84 23.71C8.84 22.19 10.08 20.95 11.6 20.95M11.6 20.95C13.13 20.95 14.36 22.19 14.36 23.71M14.36 23.71C14.36 25.23 13.13 26.47 11.6 26.47M11.6 26.47C11.38 26.47 11.15 26.44 10.94 26.39M10.94 26.39C12.23 27.42 13.75 28.17 15.41 28.55M15.41 28.55C15.79 30.73 17.86 33.2 17.86 33.2M17.86 33.2L17.87 33.2M17.87 33.2L17.88 33.2M17.88 33.2C17.88 33.2 19.95 30.73 20.33 28.55" stroke-width="0.47"/><path d="M-0.2 -0.36h36.21v36.21h-36.21z" stroke-width="0.47"/></svg></span>
+        <span class="eyebrow">At your service</span>
+        <h2 id="gx-svcs-title">Services &amp; experiences</h2>
+        <p class="gx-p">Everything we can arrange for you during your stay. Send us a request and our team will confirm it.</p>
+      </header>
+      <div class="gx-svc-list" id="gx-svc-list" data-noi18n aria-busy="true"></div>
     </div>
-    <div class="day-strip">
-      <div><div class="imgframe" style="aspect-ratio:3/4"><img loading="lazy" decoding="async" src="img/breakfast-buffet-morning-hotel-gloria-palma.jpg?v=875c9412" alt="The breakfast buffet at Glòria de Sant Jaume in the morning"></div><div class="cap" style="font-family:var(--sans);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">Morning <span style="font-family:var(--serif);text-transform:none;letter-spacing:0;font-style:italic">at Glòria</span></div></div>
-      <div><div class="imgframe" style="aspect-ratio:3/4"><img loading="lazy" decoding="async" src="img/wellness-cistern-pool-hotel-gloria.jpg?v=2385bbb1" alt="Wellness in the cistern pool beneath Glòria"></div><div class="cap" style="font-family:var(--sans);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">Wellness <span style="font-family:var(--serif);text-transform:none;letter-spacing:0;font-style:italic">beneath Glòria</span></div></div>
-      <div><div class="imgframe" style="aspect-ratio:3/4"><img loading="lazy" decoding="async" src="img/el-patio-courtyard-dining-palma.jpg?v=55e86a82" alt="Dining in the courtyard of El Patio de Glòria"></div><div class="cap" style="font-family:var(--sans);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">El Patio <span style="font-family:var(--serif);text-transform:none;letter-spacing:0;font-style:italic">lunch or evening</span></div></div>
-    </div>
-  </div>
-</section>
+  </section>
+</div>
 
 <!-- 04 CLOSING -->
 <section class="section moment-sec">
@@ -146,8 +147,8 @@
         <li><a href="el-patio.html">Restaurant</a></li><li><a href="wellness.html">Wellness</a></li>
         <li><a href="experiences.html">Experiences</a></li><li><a href="palma.html">Palma</a></li></ul></div>
       <div><h4>Here to help</h4><ul>
-        <li><a href="#contact">Contact</a></li><li><a href="faq.html">Frequently Asked Questions</a></li>
-        <li><a href="index.html#book" data-book>Book Your Stay</a></li><li><a href="careers.html">Work with us</a></li><li><a href="guest.html">Guest services</a></li></ul></div>
+        <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Frequently Asked Questions</a></li>
+        <li><a href="index.html#book" data-book>Book Your Stay</a></li><li><a href="careers.html">Work with us</a></li></ul></div>
       <div id="contact"><h4>Contact</h4>
         <div class="ct-grid">
           <div class="contact-row"><svg class="ci" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Carrer Sant Jaume, 18<br>07012 Palma de Mallorca</span></div>
@@ -161,7 +162,7 @@
           <a href="https://www.facebook.com/hotelgloriasantjaume" target="_blank" rel="noopener" data-track="facebook"><svg class="ci" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 20v-7h2.6l.4-3h-3V8.3c0-.9.3-1.4 1.5-1.4h1.6V4.2a20 20 0 0 0-2.4-.1c-2.3 0-3.8 1.4-3.8 4V10H8v3h2.4v7"/></svg><span>Facebook</span></a>
         </div></div>
     </div>
-    <div class="cabau-affil"><span class="pa">Part of</span><a href="https://cabauhotels.com/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="img/logo-cabau.webp?v=c63f5e16" alt="Cabau Hotels"></a></div>
+    <div class="cabau-band"><div class="cb-head"><span class="pa">Part of</span><a href="https://cabauhotels.com/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="img/logo-cabau.webp?v=c63f5e16" alt="Cabau Hotels"></a></div><ul class="cb-list"><li><a href="https://cabauhotels.com/aquasol-aparthotel/" target="_blank" rel="noopener" data-noi18n><span class="cb-n">Aquasol Aparthotel</span><span class="cb-p">Palmanova · Mallorca</span></a></li><li><a href="https://cabauhotels.com/bahia-suites-camp-de-mar/" target="_blank" rel="noopener" data-noi18n><span class="cb-n">Bahía Suites Camp de Mar</span><span class="cb-p">Camp de Mar · Mallorca</span></a></li><li><a href="https://cabauhotels.com/sargamassa-villas/" target="_blank" rel="noopener" data-noi18n><span class="cb-n">S’Argamassa Villas</span><span class="cb-p">Santa Eulalia · Ibiza</span></a></li><li><a href="https://cabauhotels.com/altair-suites/" target="_blank" rel="noopener" data-noi18n><span class="cb-n">Altaïr Suites</span><span class="cb-p">Puerto Rico · Gran Canaria</span></a></li><li><a href="https://cabauhotels.com/calador-apartments/" target="_blank" rel="noopener" data-noi18n><span class="cb-n">Cala d’Or Apartamentos</span><span class="cb-p">Puerto Rico · Gran Canaria</span></a></li><li><a href="https://cabauhotels.com/cala-nova/" target="_blank" rel="noopener" data-noi18n><span class="cb-n">Cala Nova Apartamentos</span><span class="cb-p">Puerto Rico · Gran Canaria</span></a></li></ul></div>
     <div class="footer-bottom">
       <span>© 2026 Glòria de Sant Jaume · Cabau Hotels. All rights reserved.</span>
       <span class="links"><a href="privacy.html">Privacy Policy</a><a href="legal.html">Legal Notice</a><a href="cookies.html">Cookie Policy</a><a href="#" data-cookie-settings>Cookie Settings</a><span>EN · ES · DE</span></span>
@@ -171,11 +172,12 @@
 
 <a class="sticky-book btn btn-dark" href="index.html#book" data-book>Check availability</a>
 
-<script src="js/i18n-data.js?v=24faq"></script>
+<script src="js/i18n-data.js?v=25at"></script>
 <script src="js/i18n.js?v=4"></script>
 <script src="js/consent.js?v=4"></script>
 <script src="js/site.js?v=21g"></script>
 <script src="js/concierge.js?v=5u" defer></script>
 <script src="js/requests.js?v=7" defer></script>
+<script src="js/guest.js?v=3" defer></script>
 </body>
 </html>
