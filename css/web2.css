@@ -205,3 +205,10 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 /* cuatro familias (the-house #families) */
 .hx-grid.g4.fam .imgframe{aspect-ratio:1/1!important}
 @media (min-width:901px){.hx-grid.g4.fam{height:auto!important;grid-template-rows:auto auto auto auto!important;grid-auto-flow:column!important;align-items:start}.hx-grid.g4.fam .item .imgframe{min-height:0!important;aspect-ratio:1/1!important}}
+
+/* cabeceras: mismo alto en todas las páginas en escritorio (15-12) */
+:root{--hero-h:88svh}
+@media (min-width:901px){
+.hero,.hx-hero,.rm-hero,.px-hero,.wl-hero,.exp-hero,.phero{height:var(--hero-h)!important;min-height:var(--hero-h)!important;max-height:none!important;aspect-ratio:auto!important}
+.hero>video,.hero>img.bg,.page-hero.hx-hero>.bg,.rm-hero>.bg,.px-hero>.bg,.wl-hero>.bg,.wl-hero>video,.phero>.bg,.phero>video{height:100%!important;width:100%!important;object-fit:cover}
+}
