@@ -292,6 +292,13 @@ try{ if(/[?&]oscuro(=|&|$)/.test(location.search)) document.documentElement.clas
       el.classList.toggle("is-today", d === t);
       if(d === t) el.setAttribute("data-tonight", label);
     });
+    /* si todo el mes ya pasó, se esconden fechas y artistas hasta cargar el mes nuevo */
+    document.querySelectorAll(".mp").forEach(function(sec){
+      var ds = [].map.call(sec.querySelectorAll("[data-date]"), function(el){ return el.getAttribute("data-date"); });
+      var ended = ds.length > 0 && ds.every(function(d){ return d < t; });
+      sec.classList.toggle("mp-ended", ended);
+      if(ended && sec.id) document.querySelectorAll('a[href="#' + sec.id + '"]').forEach(function(a){ a.style.display = "none"; });
+    });
   }
 
   /* ---------- vídeo en ventana (a[data-video]) ---------- */
@@ -319,14 +326,18 @@ try{ if(/[?&]oscuro(=|&|$)/.test(location.search)) document.documentElement.clas
     var items = document.querySelectorAll(".mp-next-list li[data-date]");
     if(!items.length) return;
     var t = iso(today()), shown = 0, upcoming = [].filter.call(items, function(li){ return li.getAttribute("data-date") >= t; });
-    var list = upcoming.length ? upcoming : [].slice.call(items, -3);
+    var list = upcoming;
     items.forEach(function(li){ li.hidden = true; });
     list.slice(0, 3).forEach(function(li){
       li.hidden = false; shown++;
       var d = parseIso(li.getAttribute("data-date")), el = li.querySelector(".mpn-date");
       try{ el.textContent = d.toLocaleDateString(document.documentElement.lang || "en", {weekday:"short", day:"numeric", month:"short"}).replace(/\./g, ""); }catch(e){}
     });
-    if(!shown) document.querySelector(".mp-next").hidden = true;
+    if(!shown){
+      document.querySelector(".mp-next").hidden = true;
+      /* sin noches próximas: fuera también el enlace al programa */
+      document.querySelectorAll(".hm-music-prog").forEach(function(a){ a.style.display = "none"; });
+    }
   }
 
   /* web2: flecha fina en los botones que no la llevan ya en el texto */

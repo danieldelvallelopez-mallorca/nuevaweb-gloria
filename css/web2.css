@@ -212,3 +212,8 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 .hero,.hx-hero,.rm-hero,.px-hero,.wl-hero,.exp-hero,.phero{height:var(--hero-h)!important;min-height:var(--hero-h)!important;max-height:none!important;aspect-ratio:auto!important}
 .hero>video,.hero>img.bg,.page-hero.hx-hero>.bg,.rm-hero>.bg,.px-hero>.bg,.wl-hero>.bg,.wl-hero>video,.phero>.bg,.phero>video{height:100%!important;width:100%!important;object-fit:cover}
 }
+
+/* música: mes terminado sin programa nuevo -> sin fechas ni artistas (21-12) */
+.mp.mp-ended .mp-month-name,.mp.mp-ended .mp-cards,.mp.mp-ended .mp-full,.mp.mp-ended .mp-rhythm{display:none!important}
+/* 48 horas en Palma: en pantallas bajas su texto no cabe en el 88 %: ahí crece en vez de cortarse (21-12) */
+@media (min-width:901px) and (max-height:800px){.p48-hero{height:auto!important}}

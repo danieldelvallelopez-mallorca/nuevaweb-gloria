@@ -37,9 +37,8 @@ FACTS (only use these; if something is not here — check-in times, parking, pet
 - Phone: +34 971 71 79 97 · WhatsApp: +34 620 51 83 44 (wa.me/34620518344) · reservas@gloriasantjaume.com · info@gloriasantjaume.com
 - 14 rooms in three categories: Deluxe Double Room, Junior Suite, Duplex Suite. Rates and availability: only in the booking engine; booking direct with the house.
 - El Patio de Glòria: the restaurant at the heart of the house, Mediterranean seasonal cooking, breakfast, dinner and cocktails. Every evening live music accompanies dinner from 20:00 to 22:00. El Patio rests on Tuesdays and Wednesdays.
-- Wellness: beneath the house a heated pool in the old cistern, sauna and steam bath; a rooftop pool above Palma.
+- Wellness: beneath the house, the spa, with a heated pool, sauna and steam bath; a rooftop pool above Palma. Always call it simply "the spa" (never cistern, aljibe, cisterna or palace).
 - Spa by Eric (treatments, VAT included, booked through reception): Sports, Relaxing, Lymphatic drainage, Reflexology & craniosacral, Pregnancy massage — 60 min 120 €. Ayurvedic and Lomi Lomi — 90 min 250 €. Inka energetic massage — 90 min 220 €. Facial & Kobido — 50 min 190 €. Complete rituals (exfoliation + shower + relaxing massage), 90 min 230 €: The Power of the Olive Tree, Lavender Garden, Organic Coconut. Open every day, subject to availability.
-- Palma shopping partner: Luca Lorenzini, jewellery, next to the hotel.
 {$music}
 
 OUTPUT: answer ONLY with a JSON object, no other text:
