@@ -186,3 +186,10 @@
   .p48-aside .pg-fig figcaption{text-align:center}
   .p48-quote{text-align:center;margin:0 auto}
 }
+
+/* ---------- paseos (arte, sabores, mañana): parada sin foto propia y dirección ---------- */
+.pg-solo{aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,42px);background:var(--cream-2);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-12px}
+.pg-solo .n{font-family:var(--serif);font-weight:400;font-size:clamp(4.5rem,9vw,8rem);line-height:.85;color:var(--turq-deep);opacity:.6}
+.pg-solo .t{font-family:var(--serif);font-size:clamp(1.6rem,2.8vw,2.4rem);line-height:1.12;color:var(--ink);max-width:14ch}
+.pg-text .pg-addr{font-family:var(--sans);font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:-.15em 0 1.1em}
+@media (max-width:900px){ .pg-solo{aspect-ratio:auto;min-height:190px} }
