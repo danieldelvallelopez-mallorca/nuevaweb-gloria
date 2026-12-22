@@ -219,17 +219,31 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 @media (min-width:901px) and (max-height:800px){.p48-hero{height:auto!important}}
 
 /* ===== 22-12-2026 · logo oficial (el de la web del hotel en cabauhotels.com): GLÒRIA de SANT JAUME | HOTEL, en vector y sin emblema.
-   El logo no encoge nunca (antes, entre 901 y 1000 px, se quedaba en nada); en portátiles pequeños se aprieta el menú. ===== */
+   El logo no encoge nunca (antes, entre 901 y 1000 px, se quedaba en nada) y se alinea con el texto de la página;
+   en portátiles pequeños se aprieta el menú para que quepan los cinco idiomas. ===== */
 .logo{flex-shrink:0}
-.logo .wordmark{height:60px;width:auto}
+.logo .wordmark{height:59px;width:auto}   /* 59 + 2x14 + 1 = cabecera de 88 px, lo que sube la foto de portada */
+@media (min-width:1181px){ .site-header .logo{margin-left:max(0px, calc(50% + var(--gutter) - 720px))} }
+@media (min-width:1181px) and (max-width:1300px){ .main-nav{gap:14px} }
 @media (min-width:901px) and (max-width:1180px){
   .logo .wordmark{height:50px}
   .header-in{padding-left:28px;padding-right:28px;gap:18px}
+  .site-header .logo{margin-left:calc(5vw - 28px)}
   .main-nav{gap:12px}
   .site-header .main-nav a{letter-spacing:.1em}
   .site-header .header-right .btn{padding:11px 14px}
 }
-@media (min-width:901px) and (max-width:1010px){ .logo .wordmark{height:44px} .header-in{padding-left:20px;padding-right:20px} }
-@media (max-width:900px){ .logo .wordmark{height:44px} }
+@media (min-width:901px) and (max-width:1010px){
+  .logo .wordmark{height:44px}
+  .header-in{padding-left:20px;padding-right:20px}
+  .site-header .logo{margin-left:calc(5vw - 20px)}
+  .main-nav{gap:8px}
+  .site-header .main-nav a{letter-spacing:.04em}
+  .site-header .header-right{gap:12px}
+}
+@media (max-width:900px){ .logo .wordmark{height:52px} }
+.site-header .main-nav a.active{margin-bottom:-4px}
+/* menú del móvil a pantalla completa también con la cabecera sólida (su desenfoque lo encerraba en 104 px) y por encima de la barra de reservas */
+.site-header:has(.mobile-menu.open){-webkit-backdrop-filter:none;backdrop-filter:none;z-index:100}
 .closing .logo{justify-content:center;margin-left:0}
 .closing .logo img{height:92px;width:auto;display:block}

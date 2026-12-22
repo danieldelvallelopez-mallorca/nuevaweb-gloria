@@ -50,7 +50,12 @@ try{ if(/[?&]oscuro(=|&|$)/.test(location.search)) document.documentElement.clas
   function initHeader(){
     var header = document.getElementById("header");
     if(!header || !header.classList.contains("on-hero")) return;
-    function onScroll(){ header.classList.toggle("on-hero", window.scrollY <= window.innerHeight * 0.7); }
+    var hero = document.querySelector(".hero, .page-hero, .exp-hero");
+    /* transparente solo mientras hay foto debajo: en móvil y tableta algunas portadas acaban antes del 70 % de la pantalla */
+    function onScroll(){
+      var overHero = !hero || hero.getBoundingClientRect().bottom > header.offsetHeight;
+      header.classList.toggle("on-hero", window.scrollY <= window.innerHeight * 0.7 && overHero);
+    }
     window.addEventListener("scroll", onScroll, {passive:true});
     onScroll();
   }
