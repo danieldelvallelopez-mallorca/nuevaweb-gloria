@@ -50,8 +50,16 @@
       if(ROOMS.indexOf(LOC) > -1) return (tfn ? tfn("Room") : "Room") + " " + LOC;
       return LOC.split("-").map(function(w){ return w.charAt(0).toUpperCase() + w.slice(1); }).join(" ");
     },
+    /* App de pedidos de la cadena (desde el 22-12-2026). Habitaciones con cero delante (0101…0207);
+       rooftop-1 aún no existe allí y va a rooftop-2. Sin ubicación conocida, o en el bar, la propia app
+       pide al cliente un QR en recepción. */
     orderUrl: function(){
-      return "https://hotelgloriapedidos.es/" + (LOC ? "?room=" + encodeURIComponent(LOC) : "?acceso=1");
+      var base = "https://cabau.mallorca.qzz.io/orders/gloria";
+      if(!LOC) return base;
+      if(ROOMS.indexOf(LOC) > -1) return base + "/0" + LOC;
+      if(LOC === "rooftop-1") return base + "/rooftop-2";
+      if(LOC === "rooftop-2" || LOC === "rooftop-3" || LOC === "spa") return base + "/" + LOC;
+      return base;
     }
   };
   var PHONE_RE = /^[0-9+() .\/\-]{6,40}$/;       // mismas reglas que api/request.php y la tabla `requests`
