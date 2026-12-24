@@ -197,7 +197,7 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 .section:not(.brk-sec):not(.rm-stay):not(.moment-sec):not(.page-hero){padding-top:var(--sec-pad)!important;padding-bottom:var(--sec-pad)!important}
 .quote-band{padding-block:var(--sec-pad)!important}
 /* mismo H1 en todas las cabeceras con foto o vídeo */
-.hero h1,.page-hero:not(.pclose):not(.px-closing) h1,.exp-hero h1{font-size:clamp(2.6rem,5vw,4.3rem)!important;line-height:1.05!important;letter-spacing:0!important}
+.hero h1,.page-hero:not(.pclose):not(.px-closing) h1,.exp-hero h1{font-size:min(clamp(2.6rem,5vw,4.3rem),9vh)!important;line-height:1.05!important;letter-spacing:0!important}
 .exp-hero h1{max-width:none!important}
 /* rejilla de cinco con texto debajo (detalles y restauración): cuatro filas */
 @media (min-width:901px){.hx-grid.g5{grid-template-rows:auto auto auto auto!important;grid-auto-flow:column!important;align-items:start}}
@@ -206,17 +206,18 @@ h1,h2,.section h2,.page-hero h2{line-height:1.05}
 .hx-grid.g4.fam .imgframe{aspect-ratio:1/1!important}
 @media (min-width:901px){.hx-grid.g4.fam{height:auto!important;grid-template-rows:auto auto auto auto!important;grid-auto-flow:column!important;align-items:start}.hx-grid.g4.fam .item .imgframe{min-height:0!important;aspect-ratio:1/1!important}}
 
-/* cabeceras: mismo alto en todas las páginas en escritorio (15-12) */
-:root{--hero-h:88svh}
-@media (min-width:901px){
+/* cabeceras: la primera foto o vídeo de cada página mide EXACTAMENTE lo mismo en todas las páginas y en todas las pantallas (24-12).
+   Antes solo en escritorio (15-12); en el móvil y la tableta iban de 380 a 930 px según la página, y «48 horas» crecía en pantallas bajas.
+   Alto = 88 % de la pantalla, nunca menos de --hero-min, para que el texto quepa en pantallas bajas o el móvil en horizontal. */
+:root{--hero-min:600px;--hero-h:max(88vh,var(--hero-min))}
+@supports (height:1svh){:root{--hero-h:max(88svh,var(--hero-min))}}
 .hero,.hx-hero,.rm-hero,.px-hero,.wl-hero,.exp-hero,.phero{height:var(--hero-h)!important;min-height:var(--hero-h)!important;max-height:none!important;aspect-ratio:auto!important}
 .hero>video,.hero>img.bg,.page-hero.hx-hero>.bg,.rm-hero>.bg,.px-hero>.bg,.wl-hero>.bg,.wl-hero>video,.phero>.bg,.phero>video{height:100%!important;width:100%!important;object-fit:cover}
-}
+/* paseos y «48 horas»: en pantallas bajas el texto sube un poco para que quepa entero dentro de la foto */
+@media (min-width:901px) and (max-height:800px){.pg-hero .hero-in,.p48-hero .hero-in{padding-top:clamp(20px,4vh,60px)!important;padding-bottom:clamp(20px,4vh,48px)!important}.pg-hero h1,.p48-hero h1{max-width:16ch}}
 
 /* música: mes terminado sin programa nuevo -> sin fechas ni artistas (21-12) */
 .mp.mp-ended .mp-month-name,.mp.mp-ended .mp-cards,.mp.mp-ended .mp-full,.mp.mp-ended .mp-rhythm{display:none!important}
-/* 48 horas en Palma: en pantallas bajas su texto no cabe en el 88 %: ahí crece en vez de cortarse (21-12) */
-@media (min-width:901px) and (max-height:800px){.p48-hero{height:auto!important}}
 
 /* ===== 22-12-2026 · logo oficial (el de la web del hotel en cabauhotels.com): GLÒRIA de SANT JAUME | HOTEL, en vector y sin emblema.
    El logo no encoge nunca (antes, entre 901 y 1000 px, se quedaba en nada) y se alinea con el texto de la página;

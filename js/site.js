@@ -1,5 +1,20 @@
 /* prueba de Lara: ?oscuro pone el difuminado de Rooms hacia negro */
 try{ if(/[?&]oscuro(=|&|$)/.test(location.search)) document.documentElement.classList.add("v-oscuro"); }catch(e){}
+/* si una hoja de estilos de la web no llega (fallo puntual de la red o del CDN, o una copia mala guardada en el navegador),
+   se pide una vez más con otra dirección: sin ella la página sale descuadrada y con otra letra (24-12) */
+window.addEventListener("load", function(){
+  var links = document.querySelectorAll('link[rel="stylesheet"][href*="css/"]');
+  for(var i = 0; i < links.length; i++){
+    var l = links[i], ok = false;
+    try{ ok = !!(l.sheet && l.sheet.cssRules && l.sheet.cssRules.length); }catch(e){ ok = true; }
+    if(ok || l.getAttribute("data-retry")) continue;
+    var n = l.cloneNode(false);
+    n.setAttribute("data-retry", "1");
+    n.href = l.href + (l.href.indexOf("?") > -1 ? "&" : "?") + "r=" + Date.now();
+    l.parentNode.insertBefore(n, l.nextSibling);
+    if(window.gloriaTrack) window.gloriaTrack("css_retry", {file: l.getAttribute("href")});
+  }
+});
 /* =====================================================================
    Glòria de Sant Jaume — comportamiento común de todas las páginas:
    header sobre hero · motor de reservas (Neobookings) · barra de
